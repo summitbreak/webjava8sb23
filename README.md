@@ -1,6 +1,6 @@
 # Hello World Spring Boot Application
 
-A simple Hello World web application built with Java 8 and Spring Boot 2.3.12.
+A simple Hello World web application built with Java 8 and Spring Boot 2.7.
 
 ## Prerequisites
 
@@ -106,7 +106,7 @@ The application initializes with the following sample data:
 ## Technologies Used
 
 - Java 8
-- Spring Boot 2.3.12.RELEASE
+- Spring Boot 2.7.14
 - Spring Web
 - Maven
 
